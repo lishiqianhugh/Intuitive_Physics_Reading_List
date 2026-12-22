@@ -31,6 +31,7 @@ This is an awesome reading list for intuitive physics raning from cognitive stud
 * [Object permanence in 3 1/2-and 4 1/2-month-old infants](http://labs.psychology.illinois.edu/ICL/articles.old/baillargeon1987.pdf.pdf), **Psychol 1987**. A psycological study to test object permanence in infants using the VoE paradigm (look longer at the impossible events).
 * [Intuitive Physics Learning in a Deep-learning Model Inspired by Developmental Psychology](https://www.nature.com/articles/s41562-022-01394-8), **Nature Human Behaviour 2022**. A computational study that introduces a deep model to learn physical concepts in the VoE paradigm.
 * [X-VoE: Measuring eXplanatory Violation of Expectation in Physical Events](https://openaccess.thecvf.com/content/ICCV2023/papers/Dai_X-VoE_Measuring_eXplanatory_Violation_of_Expectation_in_Physical_Events_ICCV_2023_paper.pdf), **ICCV 2023**. A comprehensive benchmark to assess AI's grasp of intuitive physics with explanatory capacities.
+* [Zero-shot World Models Are Developmentally Efficient Learners](https://arxiv.org/abs/2604.10333), **arXiv 2026**. Tests what a visual predictor trained on a single child’s first-person video can infer about physical scenes without task-specific training.
 
 ## Predict Physical Events
 * [Simulation as an Engine of Physical Scene Understanding](https://www.pnas.org/content/pnas/110/45/18327.full.pdf), **PNAS 2013**. The first attempt to computationally verify intuitive physics engine with simulation.
